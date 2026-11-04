@@ -1,0 +1,9 @@
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - r-tidyverse=2
+  - bioconductor-singscore=1.30
+  - bioconductor-gseabase=1.72
+  - bioconductor-complexheatmap=2.26
